@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TH Corts - Barbearia</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="container">
+      <h1>TH Corts</h1>
+      <p>Cortes modernos • Barba perfeita • Pigmentação premium • Resultado que valoriza</p>
+      <button onclick="abrirModal()" class="btn primary big">AGENDAR AGORA</button>
+    </div>
+  </header>
+
+  <!-- Sobre o Barbeiro -->
+  <section class="about">
+    <div class="container">
+      <div class="about-content">
+        <div class="about-image">
+          <img src="https://i.postimg.cc/mgd5ts3P/IMG-20260319-WA0059.jpg" alt="TH Corts - Barbeiro Profissional">
+        </div>
+        <div class="about-text">
+          <h2>TH Corts</h2>
+          <p>Especialista em fades, degradês, barba desenhada, pigmentação e tratamentos premium. Cada corte é feito com atenção total para entregar o visual que combina com você.</p>
+          <p>Ambiente clean e confortável em São José do Rio Preto-SP. Agende seu horário!</p>
+          <button onclick="abrirModal()" class="btn primary">Agendar Agora</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Serviços -->
+  <section id="servicos" class="services">
+    <div class="container">
+      <h2>Nossos Serviços</h2>
+      <div class="services-grid">
+        <div class="service-card" onclick="abrirModal('Corte')">
+          <h3>Corte</h3>
+          <p class="price">$35</p>
+          <button class="btn book">Agendar</button>
+        </div>
+        <div class="service-card" onclick="abrirModal('Barba')">
+          <h3>Barba</h3>
+          <p class="price">$30</p>
+          <button class="btn book">Agendar</button>
+        </div>
+        <div class="service-card" onclick="abrirModal('Sobrancelha')">
+          <h3>Sobrancelha</h3>
+          <p class="price">$10</p>
+          <button class="btn book">Agendar</button>
+        </div>
+        <div class="service-card" onclick="abrirModal('Luzes + Corte')">
+          <h3>Luzes + Corte</h3>
+          <p class="price">$90</p>
+          <button class="btn book">Agendar</button>
+        </div>
+        <div class="service-card" onclick="abrirModal('Nevou')">
+          <h3>Nevou</h3>
+          <p class="price">$110</p>
+          <button class="btn book">Agendar</button>
+        </div>
+        <div class="service-card" onclick="abrirModal('Pigmentação')">
+          <h3>Pigmentação</h3>
+          <p class="price">$65</p>
+          <button class="btn book">Agendar</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galeria - Trabalhos Realizados -->
+  <section class="gallery">
+    <div class="container">
+      <h2>Trabalhos Realizados</h2>
+      <div class="gallery-grid">
+        <!-- Luzes -->
+        <img src="https://i.postimg.cc/DyKCycDn/IMG-20260319-WA0097.jpg" alt="Luzes + Corte">
+        <img src="https://i.postimg.cc/43FLfRkm/IMG-20260319-WA0085.jpg" alt="Luzes + Corte detalhe">
+        <!-- Cortes -->
+        <img src="https://i.postimg.cc/ydZP7Jyx/IMG-20260319-WA0091.jpg" alt="Corte fade moderno">
+        <img src="https://i.postimg.cc/MHJYHWs6/IMG-20260319-WA0088.jpg" alt="Corte degradê">
+        <!-- Pigmentação -->
+        <img src="https://i.postimg.cc/L5k3Zr7Z/IMG-20260319-WA0087.jpg" alt="Pigmentação capilar">
+        <!-- Nova imagem adicionada -->
+        <img src="https://i.postimg.cc/P57Vhkn0/IMG-20260319-WA0090.jpg" alt="Trabalho realizado - Corte / Fade">
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal de Agendamento -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="fecharModal()">×</span>
+      <h2>Agendar Horário</h2>
+      
+      <form id="formAgendamento">
+        <input type="text" id="nome" placeholder="Seu nome completo" required>
+        <input type="tel" id="telefone" placeholder="Seu WhatsApp (ex: 17988370799 ou 5517988370799)" 
+               required pattern="[0-9]{9,13}" 
+               title="Digite apenas números (9 a 13 dígitos), com ou sem DDD e 55">
+        
+        <select id="servico" required>
+          <option value="">Escolha o serviço</option>
+          <option value="Corte">Corte - $35</option>
+          <option value="Barba">Barba - $30</option>
+          <option value="Sobrancelha">Sobrancelha - $10</option>
+          <option value="Luzes + Corte">Luzes + Corte - $90</option>
+          <option value="Nevou">Nevou - $110</option>
+          <option value="Pigmentação">Pigmentação - $65</option>
+        </select>
+        
+        <input type="date" id="data" required min="2026-03-20">
+        <input type="time" id="horario" required>
+        
+        <button type="submit" class="btn primary">Enviar Agendamento via WhatsApp</button>
+      </form>
+      
+      <p class="aviso">O barbeiro receberá sua solicitação imediatamente e confirmará em breve.</p>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>TH Corts © 2026 • São José do Rio Preto - SP</p>
+      <div class="social">
+        <a href="https://instagram.com/thcorts" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://wa.me/5517988370799" target="_blank"><i class="fab fa-whatsapp"></i></a>
+      </div>
+      <p>Site simples e funcional para facilitar seus agendamentos</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

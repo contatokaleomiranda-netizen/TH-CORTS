@@ -1,0 +1,89 @@
+* { margin:0; padding:0; box-sizing:border-box; }
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background:#0f0f0f; color:#e0e0e0; line-height:1.6;
+}
+.container { max-width:1100px; margin:0 auto; padding:0 20px; }
+
+.hero {
+  background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://via.placeholder.com/1920x800?text=PH+Corts') center/cover;
+  text-align:center; padding:140px 20px 100px;
+}
+.hero h1 { font-size:4.5rem; margin-bottom:10px; color:#fff; }
+.hero p { font-size:1.5rem; margin-bottom:30px; color:#ccc; }
+
+.btn {
+  display:inline-block; padding:14px 32px; margin:10px; text-decoration:none;
+  font-weight:bold; border-radius:50px; transition:all 0.3s; cursor:pointer;
+  border:none; font-size:1.1rem;
+}
+.primary { background:#d4af37; color:#000; }
+.primary:hover { background:#b8962e; transform:scale(1.05); }
+.big { padding:18px 40px; font-size:1.3rem; }
+
+.services { padding:80px 0; background:#111; }
+.services h2 { text-align:center; font-size:3rem; margin-bottom:50px; color:#d4af37; }
+.services-grid {
+  display:grid; grid-template-columns:repeat(auto-fit, minmax(280px,1fr)); gap:30px;
+}
+.service-card {
+  background:#1a1a1a; padding:30px; border-radius:12px; text-align:center;
+  border:1px solid #333; transition:0.3s; cursor:pointer;
+}
+.service-card:hover { transform:translateY(-10px); border-color:#d4af37; }
+.service-card h3 { font-size:1.7rem; margin-bottom:10px; }
+.price { font-size:2.4rem; font-weight:bold; color:#d4af37; margin:10px 0; }
+.book { background:#d4af37; color:#000; margin-top:15px; display:block; }
+.highlight { border:2px solid #d4af37; background:#222; }
+
+.about { padding:80px 0; background:#111; }
+.about-content {
+  display:flex; align-items:center; gap:50px; flex-wrap:wrap; justify-content:center;
+}
+.about-image img {
+  width:100%; max-width:420px; border-radius:15px;
+  border:4px solid #d4af37; box-shadow:0 10px 30px rgba(212,175,85,0.2);
+}
+.about-text { max-width:550px; }
+.about-text h2 { font-size:3rem; color:#d4af37; margin-bottom:20px; }
+.about-text p { font-size:1.25rem; margin-bottom:20px; }
+
+.gallery { padding:80px 0; background:#000; }
+.gallery h2 { text-align:center; font-size:3rem; margin-bottom:50px; color:#d4af37; }
+.gallery-grid {
+  display:grid; grid-template-columns:repeat(auto-fit, minmax(300px,1fr)); gap:20px;
+}
+.gallery img {
+  width:100%; height:420px; object-fit:cover; border-radius:12px;
+  transition:0.4s;
+}
+.gallery img:hover { transform:scale(1.05); }
+
+.modal {
+  display:none; position:fixed; top:0; left:0; width:100%; height:100%;
+  background:rgba(0,0,0,0.9); z-index:1000; align-items:center; justify-content:center;
+}
+.modal-content {
+  background:#1a1a1a; padding:35px; border-radius:15px; width:90%; max-width:480px;
+  border:2px solid #d4af37; position:relative;
+}
+.close {
+  position:absolute; top:15px; right:20px; font-size:2.5rem; cursor:pointer;
+  color:#d4af37;
+}
+.modal input, .modal select {
+  width:100%; padding:14px; margin:12px 0; background:#222; border:1px solid #444;
+  color:#fff; border-radius:8px; font-size:1.1rem;
+}
+.aviso { text-align:center; font-size:0.95rem; color:#aaa; margin-top:20px; }
+
+footer {
+  background:#000; text-align:center; padding:50px 0; border-top:1px solid #333;
+}
+.social a { color:#d4af37; font-size:2.2rem; margin:0 20px; text-decoration:none; }
+
+@media (max-width:768px) {
+  .hero { padding:100px 20px 70px; }
+  .hero h1 { font-size:3.2rem; }
+  .about-content { flex-direction:column; text-align:center; }
+}
